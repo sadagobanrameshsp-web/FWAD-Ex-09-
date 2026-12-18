@@ -115,9 +115,10 @@ Page 4:
 <div class="label" ><div class="text-wrapper" >Thank you!!</div></div>
 </body>
 </html>
-OUTPUT:
 ```
-RESULT:
+OUTPUT:
 <img width="1107" height="353" alt="image" src="https://github.com/user-attachments/assets/de93ecf6-a9dd-4b8c-bde3-00d9497996e2" />
+RESULT:
+
 
 The program to design, develop, and deploy a web application for event registration using the Figma UI tool is completed successfully.
